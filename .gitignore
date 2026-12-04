@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env*.local
+# banco SQLite local (contém senhas e avaliações)
+data/
+*.db
+*.db-*
